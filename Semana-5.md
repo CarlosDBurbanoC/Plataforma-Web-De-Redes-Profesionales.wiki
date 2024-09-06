@@ -1,6 +1,108 @@
 # Plataforma Web De Redes Profesionales
 
-### **-Requerimientos Funcionales**
+## **-Listado de Requisitos**
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/LABINF~1.PAS/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/LABINF~1.PAS/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	padding-left:18px;
+	mso-char-indent-count:2;}
+-->
+
+
+
+</head>
+
+<body link="#0563C1" vlink="#954F72" lang=ES-CO style='tab-interval:35.4pt'>
+
+
+RF001 | RegistroUsuario
+-- | --
+RF002 | AutenticaciónRedesSociales
+RF003 | RecuperaciónContraseña
+RF004 | GestiónPerfil
+RF005 | InformaciónProfesional
+RF006 | PersonalizaciónPerfil
+RF007 | GestiónConexiones
+RF008 | FeedNoticias
+RF009 | PublicaciónContenido
+RF010 | InteracciónPublicaciones
+RF011 | BúsquedaAvanzada
+RF012 | FiltradoResultados
+RF013 | PublicaciónOfertas
+RF014 | PostulaciónEmpleos
+RF015 | GestiónPostulaciones
+RF016 | MensajeríaInterna
+RF017 | NotificacionesTiempoReal
+RF018 | ConfiguraciónPrivacidad
+RF019 | GestiónCuenta
+RF020 | IntegraciónServicios
+RF021 | CompartirContenido
+RF022 | DiseñoInterfaz
+RF023 | AdaptaciónMultidispositivo
+
+
+
+</body>
+
+</html>
+
+
+## **-Requerimientos Funcionales**
+
 RF001.	Registro de usuarios mediante correo electrónico.
 
 RF002.	Autenticación a través de cuentas de redes sociales (opcional).
@@ -48,7 +150,7 @@ RF022.	Diseño de una interfaz intuitiva y amigable.
 RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 
-### **-Requerimientos No Funcionales**
+## **-Requerimientos No Funcionales**
 
 1. Escalabilidad
 
