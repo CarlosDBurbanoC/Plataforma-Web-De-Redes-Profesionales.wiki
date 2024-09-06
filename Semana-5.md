@@ -16,8 +16,6 @@ href="file:///C:/Users/LABINF~1.PAS/AppData/Local/Temp/msohtmlclip1/01/clip.htm"
 <link rel=File-List
 href="file:///C:/Users/LABINF~1.PAS/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 
-
-
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -52,7 +50,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{font-size:12.0pt;
 	font-family:"Times New Roman", serif;
 	mso-font-charset:0;
@@ -60,9 +58,16 @@ td
 	vertical-align:middle;
 	padding-left:18px;
 	mso-char-indent-count:2;}
+.xl66
+	{color:#111111;
+	font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	padding-left:18px;
+	mso-char-indent-count:2;}
 -->
-
-
 
 </head>
 
@@ -93,13 +98,29 @@ RF020 | IntegraciónServicios
 RF021 | CompartirContenido
 RF022 | DiseñoInterfaz
 RF023 | AdaptaciónMultidispositivo
+RFN001 | Capacidad de Escalabilidad
+RFN002 | Protección de Datos y Autenticación
+RFN003 | Prevención de Ataques Cibernéticos
+RFN004 | Respuesta Rápida del Sistema
+RFN005 | Manejo de Carga de Tráfico
+RFN006 | Tiempo de Respuesta Mínimo
+RFN007 | Alta Disponibilidad del Sistema
+RFN008 | Facilidad de Mantenimiento
+RFN009 | Compatibilidad con Navegadores y SO
+RFN010 | Soporte para Múltiples Resoluciones
+RFN011 | Cumplimiento de Estándares de Accesibilidad
+RFN012 | Funcionalidades de Accesibilidad
+RFN013 | Interfaz de Usuario Intuitiva
+RFN014 | Herramientas de Monitoreo y Registro
+RFN015 | Análisis de Uso
+RFN016 | Cumplimiento de Normativas de Protección de Datos
+RFN017 | Conformidad Legal en Tratamiento de Datos
 
 
 
 </body>
 
 </html>
-
 
 ## **-Requerimientos Funcionales**
 
