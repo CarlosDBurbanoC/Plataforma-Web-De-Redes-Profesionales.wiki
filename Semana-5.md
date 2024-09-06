@@ -59,6 +59,6 @@
 
 ![PROYECTO_ - DIAGRAMA DE CONTEXTO PROYECTO](https://github.com/user-attachments/assets/b57295ac-19c2-410d-868f-075777c9875c)
 
-### Diagrama de Clases
+### -Diagrama de Clases
 
 ![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
