@@ -49,17 +49,21 @@ RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 
 ### **-Requerimientos No Funcionales**
+
 1. Escalabilidad
+
    RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento.
 
 
 2. Seguridad
+
    RFN002. Protección de datos personales y de autenticación mediante mecanismos de encriptación y otros métodos de seguridad.
 
    RFN003. Implementación de medidas para prevenir ataques cibernéticos
 
 
-3. Rendimiento
+3. Rendimient
+
    RFN004. El sistema debe responder rápidamente a las interacciones del usuario
 
    RFN005. Debe manejar la carga de tráfico prevista sin demoras significativas.
