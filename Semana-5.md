@@ -223,3 +223,6 @@ RF023.	Adaptación para dispositivos móviles y de escritorio.
 ### -Diagrama de Clases
 
 ![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
+
+
+![HackPcGIF](https://github.com/user-attachments/assets/754d5756-7dcf-46cd-8088-5ab8cfcf16db)
