@@ -168,7 +168,6 @@ RF021.	Opciones para compartir perfiles y contenido en otras redes sociales.
 
 RF022.	Diseño de una interfaz intuitiva y amigable.
 
-RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
