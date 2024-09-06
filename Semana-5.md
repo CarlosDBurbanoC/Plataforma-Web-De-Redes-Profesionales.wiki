@@ -51,7 +51,9 @@
    - Implementación de herramientas para el monitoreo continuo del sistema y el registro de eventos importantes 
    - Análisis de uso para mejorar la experiencia del usuario y detectar problemas antes de que afecten a los usuarios finales.
 10. Legalidad y Cumplimiento
-    - Cumplimiento con las normativas de protección de datos, según la región de operación.
+    - Cumplimiento con las normativas de protección de d
+![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
+atos, según la región de operación.
     - Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
 
 
@@ -59,3 +61,6 @@
 
 ![PROYECTO_ - DIAGRAMA DE CONTEXTO PROYECTO](https://github.com/user-attachments/assets/b57295ac-19c2-410d-868f-075777c9875c)
 
+### Diagrama de Clases
+
+![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
