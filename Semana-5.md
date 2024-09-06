@@ -1,6 +1,6 @@
 # Plataforma Web De Redes Profesionales
 
-### **Requerimientos Funcionales**
+### **-Requerimientos Funcionales**
 1.	Registro de usuarios mediante correo electrónico.
 2.	Autenticación a través de cuentas de redes sociales (opcional).
 3.	Recuperación segura de contraseñas.
@@ -25,7 +25,7 @@
 22.	Diseño de una interfaz intuitiva y amigable.
 23.	Adaptación para dispositivos móviles y de escritorio.
 
-### **Requerimientos No Funcionales**
+### **-Requerimientos No Funcionales**
 1. Escalabilidad
    - El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento.
 2. Seguridad
