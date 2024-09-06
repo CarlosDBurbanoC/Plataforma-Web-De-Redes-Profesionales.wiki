@@ -50,64 +50,64 @@ RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 ### **-Requerimientos No Funcionales**
 1. Escalabilidad
-  RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento.
+   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento.
 
 
 2. Seguridad
-  RFN002. Protección de datos personales y de autenticación mediante mecanismos de encriptación y otros métodos de seguridad.
+   RFN002. Protección de datos personales y de autenticación mediante mecanismos de encriptación y otros métodos de seguridad.
 
-  RFN003. Implementación de medidas para prevenir ataques cibernéticos
+   RFN003. Implementación de medidas para prevenir ataques cibernéticos
 
 
 3. Rendimiento
-  RFN004. El sistema debe responder rápidamente a las interacciones del usuario
+   RFN004. El sistema debe responder rápidamente a las interacciones del usuario
 
-  RFN005. Debe manejar la carga de tráfico prevista sin demoras significativas.
+   RFN005. Debe manejar la carga de tráfico prevista sin demoras significativas.
 
-  RFN006. Tiempo de respuesta mínimo para búsquedas y consultas.
+   RFN006. Tiempo de respuesta mínimo para búsquedas y consultas.
 
 
 4. Disponibilidad
 
-  RFN007. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo.
+   RFN007. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo.
 
 
 5. Mantenibilidad
 
-  RFN008. El sistema debe ser fácil de mantener, con un código bien documentado y modular para facilitar actualizaciones y correcciones.
+   RFN008. El sistema debe ser fácil de mantener, con un código bien documentado y modular para facilitar actualizaciones y correcciones.
 
 
 6. Compatibilidad
 
-  RFN009. Asegurar la compatibilidad con navegadores modernos y sistemas operativos.
+   RFN009. Asegurar la compatibilidad con navegadores modernos y sistemas operativos.
 
-  RFN010. Soporte para varios tamaños de pantalla y resoluciones.
+   RFN010. Soporte para varios tamaños de pantalla y resoluciones.
 
 
 7. Accesibilidad
 
-  RFN011. Cumplimiento con los estándares de accesibilidad para usuarios con discapacidades.
+   RFN011. Cumplimiento con los estándares de accesibilidad para usuarios con discapacidades.
 
-  RFN012. Inclusión de funcionalidades como lectores de pantalla, textos alternativos y teclas de acceso rápido.
+   RFN012. Inclusión de funcionalidades como lectores de pantalla, textos alternativos y teclas de acceso rápido.
 
 
 8. Usabilidad
 
-  RFN013. La interfaz de usuario debe ser intuitiva y fácil de usar, minimizando la curva de aprendizaje para nuevos usuarios.
+   RFN013. La interfaz de usuario debe ser intuitiva y fácil de usar, minimizando la curva de aprendizaje para nuevos usuarios.
 
 
 9. Monitoreo y Registro
 
-  RFN014. Implementación de herramientas para el monitoreo continuo del sistema y el registro de eventos importantes 
+   RFN014. Implementación de herramientas para el monitoreo continuo del sistema y el registro de eventos importantes 
 
-  RFN015.  Análisis de uso para mejorar la experiencia del usuario y detectar problemas antes de que afecten a los usuarios finales.
+   RFN015.  Análisis de uso para mejorar la experiencia del usuario y detectar problemas antes de que afecten a los usuarios finales.
 
 
 10. Legalidad y Cumplimiento
 
-  RFN016. Cumplimiento con las normativas de protección de datos, según la región de operación.
+   RFN016. Cumplimiento con las normativas de protección de datos, según la región de operación.
 
-  RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
+   RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
 
 
 ### -Diagrama de contexto
