@@ -1,29 +1,29 @@
 # Plataforma Web De Redes Profesionales
 
 ### **-Requerimientos Funcionales**
-1.	Registro de usuarios mediante correo electrónico.
-2.	Autenticación a través de cuentas de redes sociales (opcional).
-3.	Recuperación segura de contraseñas.
-4.	Creación y edición de perfiles profesionales.
-5.	Inclusión de información personal, experiencia laboral, educación, habilidades y certificaciones.
-6.	Carga de foto de perfil y banner personalizado.
-7.	Envío y recepción de solicitudes de conexión.
-8.	Visualización de un feed de noticias con actualizaciones de contactos.
-9.	Creación y publicación de actualizaciones de estado, artículos y contenido multimedia.
-10.	Funcionalidades de interacción como "me gusta" y comentarios en publicaciones.
-11.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
-12.	Filtrado de resultados por ubicación, industria, nivel de experiencia, etc.
-13.	Publicación de ofertas de empleo por parte de empresas.
-14.	Posibilidad para los usuarios de postularse a las ofertas.
-15.	Gestión de postulaciones por parte de los usuarios.
-16.	Sistema de mensajería para comunicación directa entre usuario,
-17.	Notificaciones en tiempo real sobre solicitudes de conexión, mensajes y actualizaciones.
-18.	Configuración de la privacidad del perfil (quién puede ver la información).
-19.	Gestión de configuraciones de cuenta y notificaciones.
-20.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
-21.	Opciones para compartir perfiles y contenido en otras redes sociales.
-22.	Diseño de una interfaz intuitiva y amigable.
-23.	Adaptación para dispositivos móviles y de escritorio.
+RF001.	Registro de usuarios mediante correo electrónico.
+RF002.	Autenticación a través de cuentas de redes sociales (opcional).
+RF003.	Recuperación segura de contraseñas.
+RF004.	Creación y edición de perfiles profesionales.
+RF005.	Inclusión de información personal, experiencia laboral, educación, habilidades y certificaciones.
+RF006.	Carga de foto de perfil y banner personalizado.
+RF007.	Envío y recepción de solicitudes de conexión.
+RF008.	Visualización de un feed de noticias con actualizaciones de contactos.
+RF009.	Creación y publicación de actualizaciones de estado, artículos y contenido multimedia.
+RF010.	Funcionalidades de interacción como "me gusta" y comentarios en publicaciones.
+RF011.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
+RF012.	Filtrado de resultados por ubicación, industria, nivel de experiencia, etc.
+RF013.	Publicación de ofertas de empleo por parte de empresas.
+RF014.	Posibilidad para los usuarios de postularse a las ofertas.
+RF015.	Gestión de postulaciones por parte de los usuarios.
+RF016.	Sistema de mensajería para comunicación directa entre usuario,
+RF017.	Notificaciones en tiempo real sobre solicitudes de conexión, mensajes y actualizaciones.
+RF018.	Configuración de la privacidad del perfil (quién puede ver la información).
+RF019.	Gestión de configuraciones de cuenta y notificaciones.
+RF020.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
+RF021.	Opciones para compartir perfiles y contenido en otras redes sociales.
+RF022.	Diseño de una interfaz intuitiva y amigable.
+RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 ### **-Requerimientos No Funcionales**
 1. Escalabilidad
