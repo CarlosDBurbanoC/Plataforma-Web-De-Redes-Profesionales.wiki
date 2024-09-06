@@ -1,3 +1,5 @@
+<div align="center">
+
 # Plataforma Web De Redes Profesionales
 
 ### **-Requerimientos Funcionales**
