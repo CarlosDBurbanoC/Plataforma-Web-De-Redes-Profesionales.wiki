@@ -1,6 +1,6 @@
-# Plataforma Web De Redes Profesionales
+# 👨‍💻 Plataforma Web De Redes Profesionales 👩‍💻
 
-## **-Listado de Requisitos**
+## **LISTADO DE REQUISITOS**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -122,7 +122,7 @@ RFN017 | Conformidad Legal en Tratamiento de Datos
 
 </html>
 
-### **-Requerimientos Funcionales**
+### ✨ **-REQUERIMIENTOS FUNCIONALES** ✨
 
 RF001.	Registro de usuarios mediante correo electrónico.
 
@@ -171,7 +171,7 @@ RF022.	Diseño de una interfaz intuitiva y amigable.
 RF023.	Adaptación para dispositivos móviles y de escritorio.
 
 
-### **-Requerimientos No Funcionales**
+### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
 1. Escalabilidad
 
@@ -237,11 +237,11 @@ RF023.	Adaptación para dispositivos móviles y de escritorio.
    RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
 
 
-## -Diagrama de contexto
+## 📈 -DIAGRAMA DE CONTEXTO 📈
 
 ![PROYECTO_ - DIAGRAMA DE CONTEXTO PROYECTO](https://github.com/user-attachments/assets/b57295ac-19c2-410d-868f-075777c9875c)
 
-## -Diagrama de Clases
+## 💻-Diagrama de Clases 💻
 
 ![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
 
