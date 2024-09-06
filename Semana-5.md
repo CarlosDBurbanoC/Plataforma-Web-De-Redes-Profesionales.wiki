@@ -2,28 +2,51 @@
 
 ### **-Requerimientos Funcionales**
 RF001.	Registro de usuarios mediante correo electrónico.
+
 RF002.	Autenticación a través de cuentas de redes sociales (opcional).
+
 RF003.	Recuperación segura de contraseñas.
+
 RF004.	Creación y edición de perfiles profesionales.
+
 RF005.	Inclusión de información personal, experiencia laboral, educación, habilidades y certificaciones.
+
 RF006.	Carga de foto de perfil y banner personalizado.
+
 RF007.	Envío y recepción de solicitudes de conexión.
+
 RF008.	Visualización de un feed de noticias con actualizaciones de contactos.
+
 RF009.	Creación y publicación de actualizaciones de estado, artículos y contenido multimedia.
+
 RF010.	Funcionalidades de interacción como "me gusta" y comentarios en publicaciones.
+
 RF011.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
+
 RF012.	Filtrado de resultados por ubicación, industria, nivel de experiencia, etc.
+
 RF013.	Publicación de ofertas de empleo por parte de empresas.
+
 RF014.	Posibilidad para los usuarios de postularse a las ofertas.
+
 RF015.	Gestión de postulaciones por parte de los usuarios.
+
 RF016.	Sistema de mensajería para comunicación directa entre usuario,
+
 RF017.	Notificaciones en tiempo real sobre solicitudes de conexión, mensajes y actualizaciones.
+
 RF018.	Configuración de la privacidad del perfil (quién puede ver la información).
+
 RF019.	Gestión de configuraciones de cuenta y notificaciones.
+
 RF020.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
+
 RF021.	Opciones para compartir perfiles y contenido en otras redes sociales.
+
 RF022.	Diseño de una interfaz intuitiva y amigable.
+
 RF023.	Adaptación para dispositivos móviles y de escritorio.
+
 
 ### **-Requerimientos No Funcionales**
 1. Escalabilidad
