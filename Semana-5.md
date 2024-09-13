@@ -88,7 +88,7 @@ RF041.  Eliminar una publicación.
 
 1. Escalabilidad
 
-   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 40 a 100 usuarios).
+   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 750 a 1500 usuarios).
 
 2. Seguridad
 
