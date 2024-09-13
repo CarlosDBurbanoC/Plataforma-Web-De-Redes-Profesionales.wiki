@@ -4,7 +4,7 @@
 
 RF001.	Registro de usuarios mediante correo electrónico.
 
-RF002.	Autenticación a través de cuentas de redes sociales.
+RF002.	Registro por cuentas de redes sociales.
 
 RF003.	Recuperación de contraseñas.
 
@@ -68,7 +68,7 @@ RF032.	Notificaciones en tiempo real sobre actualizaciones.
 
 RF033.	Configuración de la privacidad del perfil (quién puede ver la información).
 
-RF034.	Gestión de configuraciones de cuenta y notificaciones.
+RF034.	Gestión de configuraciones de cuenta por parte del usuario.
 
 RF035.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
 
@@ -78,6 +78,7 @@ RF037.	Diseño de una interfaz intuitiva y amigable.
 
 RF038.  Autentificación de cuenta.
 
+RF039. gestión de notificaciones que el usuario reciba.
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
