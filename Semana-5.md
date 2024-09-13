@@ -8,7 +8,7 @@ RF002.	Registro por cuentas de redes sociales.
 
 RF003.	Recuperación de contraseñas.
 
-RF004.	Creación de perfiles profesionales.
+RF004.	El usuario puede crear un perfil profesional.
 
 RF005.  Edición de perfiles profesionales.
 
