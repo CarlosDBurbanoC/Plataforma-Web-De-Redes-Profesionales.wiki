@@ -6,7 +6,7 @@ RF001.	Registro de usuarios mediante correo electrónico.
 
 RF002.	Autenticación a través de cuentas de redes sociales.
 
-RF003.	Recuperación segura de contraseñas.
+RF003.	Recuperación de contraseñas.
 
 RF004.	Creación de perfiles profesionales.
 
@@ -76,6 +76,7 @@ RF036.	Opciones para compartir perfiles y contenido en otras redes sociales.
 
 RF037.	Diseño de una interfaz intuitiva y amigable.
 
+RF038.  Autentificación de cuenta.
 
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
