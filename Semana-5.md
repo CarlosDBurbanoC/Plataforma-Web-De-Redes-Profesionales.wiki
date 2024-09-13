@@ -150,7 +150,7 @@ RF037.	Diseño de una interfaz intuitiva y amigable.
 
 ## 💻-Diagrama de Clases 💻
 
-![DiagramaDeClases drawio](https://github.com/user-attachments/assets/a41fa5a0-2b42-4afb-a1d1-93c62a369913)
+![Copia de DiagramaDeClases drawio 2](https://github.com/user-attachments/assets/8a7a5a77-0885-4af4-bb3e-32e992142964)
 
 
 ![HackPcGIF](https://github.com/user-attachments/assets/754d5756-7dcf-46cd-8088-5ab8cfcf16db)
