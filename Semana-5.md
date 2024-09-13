@@ -150,7 +150,7 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 ## 📈 -DIAGRAMA DE CONTEXTO 📈
 
-![PROYECTO_ - DIAGRAMA DE CONTEXTO PROYECTO](https://github.com/user-attachments/assets/b57295ac-19c2-410d-868f-075777c9875c)
+![image](https://github.com/user-attachments/assets/e08ad3a2-0a7c-497e-941c-8cb86b696c92)
 
 ## 💻-Diagrama de Clases 💻
 
