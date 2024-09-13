@@ -82,6 +82,8 @@ RF039.  Gestión de notificaciones que el usuario reciba.
 
 RF040.  Opciones para compartir contenido en otras redes sociales.
 
+RF041.  Eliminar una publicación.
+
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
 1. Escalabilidad
