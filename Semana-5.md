@@ -78,9 +78,9 @@ RF037.	Diseño de una interfaz intuitiva y amigable.
 
 RF038.  Autentificación de cuenta.
 
-RF039. gestión de notificaciones que el usuario reciba.
+RF039.  Gestión de notificaciones que el usuario reciba.
 
-RF040. Opciones para compartir contenido en otras redes sociales.
+RF040.  Opciones para compartir contenido en otras redes sociales.
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
