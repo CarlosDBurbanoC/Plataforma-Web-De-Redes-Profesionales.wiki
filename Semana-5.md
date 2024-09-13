@@ -40,7 +40,7 @@ RF018.	Creación de artículos.
 
 RF019.	Publicación de artículos.
 
-RF020.	Creación de contenido multimedia.
+RF020.	Creación de contenido multimedia (imágenes, videos, documentos).
 
 RF021.	Publicación de contenido multimedia. 
 
