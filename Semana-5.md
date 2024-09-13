@@ -103,7 +103,7 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 4. Disponibilidad
 
-   RFN006. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo (El sistema debe estar disponible el 99% del tiempo, es decir que debe tener un alrededor de 1 minuto de inactividad por día).
+   RFN006. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo (El sistema debe estar disponible el 99% del tiempo).
 
 5. Mantenibilidad
 
