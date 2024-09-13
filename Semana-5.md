@@ -99,7 +99,7 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
    RFN004. Debe manejar la carga de tráfico prevista sin demoras significativas. (El trafica de carga no debe superar 3 segundos).
 
-   RFN005. Tiempo de respuesta mínimo para búsquedas y consultas. (Menos de 3 segundos para preguntas simples y menos 6 segundos para preguntas complejas)
+   RFN005. Tiempo de respuesta mínimo para búsquedas y consultas. (Menos de 3 segundos para preguntas simples)
 
 4. Disponibilidad
 
