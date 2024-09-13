@@ -28,7 +28,7 @@ RF012.	Carga de foto de banner personalizado.
 
 RF013.	Envío de solicitudes de conexión.
 
-RF014. recepción de solicitudes de conexión.
+RF014.  Recepción de solicitudes de conexión.
 
 RF015.	Visualización de un feed de noticias con actualizaciones de contactos.
 
@@ -46,7 +46,7 @@ RF021.	Publicación de contenido multimedia.
 
 RF022.	Funcionalidades de interacción como "me gusta" 
 
-RF023.  comentarios en publicaciones.
+RF023.  Comentarios en publicaciones.
 
 RF024.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
 
