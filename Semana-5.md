@@ -86,66 +86,56 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 1. Escalabilidad
 
-   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 200 a 500 usuarios).
-
+   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 20 a 50 usuarios).
 
 2. Seguridad
 
-   RFN002. Protección de datos personales y de autenticación mediante mecanismos de encriptación y otros métodos de seguridad.
-
-   RFN003. Implementación de medidas para prevenir ataques cibernéticos
-
+   RFN002. Protección de datos personales y de autenticación mediante mecanismos de encriptación y otros métodos de seguridad
 
 3. Rendimiento
 
-   RFN004. El sistema debe responder rápidamente a las interacciones del usuario
+   RFN003. El sistema debe responder rápidamente a las interacciones del usuario (Debe responder entre 1 a 3 segundos)
 
-   RFN005. Debe manejar la carga de tráfico prevista sin demoras significativas.
+   RFN004. Debe manejar la carga de tráfico prevista sin demoras significativas. (El trafica de carga no debe superar 3 segundos).
 
-   RFN006. Tiempo de respuesta mínimo para búsquedas y consultas.
-
+   RFN005. Tiempo de respuesta mínimo para búsquedas y consultas. (Menos de 3 segundos para preguntas simples y menos 6 segundos para preguntas complejas)
 
 4. Disponibilidad
 
-   RFN007. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo.
-
+   RFN006. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo (El sistema debe estar disponible el 99% del tiempo, es decir que debe tener un alrededor de 1 minuto de inactividad por dia).
 
 5. Mantenibilidad
 
-   RFN008. El sistema debe ser fácil de mantener, con un código bien documentado y modular para facilitar actualizaciones y correcciones.
-
+   RFN007. El sistema debe ser fácil de mantener, con un código bien documentado y modular para facilitar actualizaciones y correcciones.
 
 6. Compatibilidad
 
-   RFN009. Asegurar la compatibilidad con navegadores modernos y sistemas operativos.
+   RFN008. Asegurar la compatibilidad con navegadores modernos y sistemas operativos.
 
-   RFN010. Soporte para varios tamaños de pantalla y resoluciones.
+   RFN009. Soporte para varios tamaños de pantalla y resoluciones.
 
 
 7. Accesibilidad
 
-   RFN011. Cumplimiento con los estándares de accesibilidad para usuarios con discapacidades.
+   RFN010. Cumplimiento con los estándares de accesibilidad para usuarios con discapacidades.
 
-   RFN012. Inclusión de funcionalidades como lectores de pantalla, textos alternativos y teclas de acceso rápido.
-
+   RFN011. Inclusión de funcionalidades como lectores de pantalla, textos alternativos y teclas de acceso rápido.
 
 8. Usabilidad
 
-   RFN013. La interfaz de usuario debe ser intuitiva y fácil de usar, minimizando la curva de aprendizaje para nuevos usuarios.
-
+   RFN012. La interfaz de usuario debe ser intuitiva y fácil de usar, minimizando la curva de aprendizaje para nuevos usuarios.(Las acciones deben ser realizadas en 1 segundo)
 
 9. Monitoreo y Registro
 
-   RFN014. Implementación de herramientas para el monitoreo continuo del sistema y el registro de eventos importantes 
+   RFN013. Implementación de herramientas para el monitoreo continuo del sistema y el registro de eventos importantes (Notificacion de registro en menos de 10 segundos)
 
-   RFN015.  Análisis de uso para mejorar la experiencia del usuario y detectar problemas antes de que afecten a los usuarios finales.
-
+   RFN014.  Análisis de uso para mejorar la experiencia del usuario y detectar problemas antes de que afecten a los usuarios finales. (Procesamiento de analisis en menos de 40 segundos)
 
 10. Legalidad y Cumplimiento
 
-    RFN016. Cumplimiento con las normativas de protección de datos, según la región de operación.
+    RFN015. Cumplimiento con las normativas de protección de datos, según la región de operación.
 
-    RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
+    RFN016. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
 
 
 ## 📈 -DIAGRAMA DE CONTEXTO 📈
