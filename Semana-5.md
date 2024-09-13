@@ -26,9 +26,9 @@ RF011.	Carga de foto de perfil.
 
 RF012.	Carga de foto de banner personalizado.
 
-RF013.	Envío de solicitudes de conexión.
+RF013. Implementar un sistema de envío de solicitudes de conexión.
 
-RF014.  Recepción de solicitudes de conexión.
+RF014.  Implementar un sistema de recepción de solicitudes de conexión.
 
 RF015.	Visualización de un feed de noticias con actualizaciones de contactos.
 
