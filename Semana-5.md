@@ -86,7 +86,7 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 1. Escalabilidad
 
-   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 20 a 50 usuarios).
+   RFN001. El sistema debe ser capaz de manejar un número creciente de usuarios y datos sin pérdida de rendimiento (Debe manejar un numero de 40 a 100 usuarios).
 
 2. Seguridad
 
