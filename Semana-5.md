@@ -143,9 +143,9 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 10. Legalidad y Cumplimiento
 
-   RFN016. Cumplimiento con las normativas de protección de datos, según la región de operación.
+    RFN016. Cumplimiento con las normativas de protección de datos, según la región de operación.
 
-   RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
+    RFN017. Aseguramiento de la conformidad legal en todos los aspectos del tratamiento de datos y la operación de la plataforma.
 
 
 ## 📈 -DIAGRAMA DE CONTEXTO 📈
