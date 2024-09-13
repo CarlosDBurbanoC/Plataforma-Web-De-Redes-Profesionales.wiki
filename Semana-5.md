@@ -72,13 +72,15 @@ RF034.	Gestión de configuraciones de cuenta por parte del usuario.
 
 RF035.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
 
-RF036.	Opciones para compartir perfiles y contenido en otras redes sociales.
+RF036.	Opciones para compartir perfiles.
 
 RF037.	Diseño de una interfaz intuitiva y amigable.
 
 RF038.  Autentificación de cuenta.
 
 RF039. gestión de notificaciones que el usuario reciba.
+
+RF040. Opciones para compartir contenido en otras redes sociales.
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
