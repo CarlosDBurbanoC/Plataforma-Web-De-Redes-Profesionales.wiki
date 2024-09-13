@@ -8,43 +8,73 @@ RF002.	Autenticación a través de cuentas de redes sociales (opcional).
 
 RF003.	Recuperación segura de contraseñas.
 
-RF004.	Creación y edición de perfiles profesionales.
+RF004.	Creación de perfiles profesionales.
 
-RF005.	Inclusión de información personal, experiencia laboral, educación, habilidades y certificaciones.
+RF005.  Edición de perfiles profesionales.
 
-RF006.	Carga de foto de perfil y banner personalizado.
+RF006.	Inclusión de información personal.
+ 
+RF007.  Inclusión de experiencia laboral.
 
-RF007.	Envío y recepción de solicitudes de conexión.
+RF008.  Inclusión de información de educación.
 
-RF008.	Visualización de un feed de noticias con actualizaciones de contactos.
+RF009.  Inclusión de información de habilidades.
 
-RF009.	Creación y publicación de actualizaciones de estado, artículos y contenido multimedia.
+RF010.  Inclusión de información de certificaciones.
 
-RF010.	Funcionalidades de interacción como "me gusta" y comentarios en publicaciones.
+RF011.	Carga de foto de perfil.
 
-RF011.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
+RF012.	Carga de foto de banner personalizado.
 
-RF012.	Filtrado de resultados por ubicación, industria, nivel de experiencia, etc.
+RF013.	Envío de solicitudes de conexión.
 
-RF013.	Publicación de ofertas de empleo por parte de empresas.
+RF014. recepción de solicitudes de conexión.
 
-RF014.	Posibilidad para los usuarios de postularse a las ofertas.
+RF015.	Visualización de un feed de noticias con actualizaciones de contactos.
 
-RF015.	Gestión de postulaciones por parte de los usuarios.
+RF016.	Creación de actualizaciones de estado.
 
-RF016.	Sistema de mensajería para comunicación directa entre usuario,
+RF017.	Publicación de actualizaciones de estado.
 
-RF017.	Notificaciones en tiempo real sobre solicitudes de conexión, mensajes y actualizaciones.
+RF018.	Creación de artículos.
 
-RF018.	Configuración de la privacidad del perfil (quién puede ver la información).
+RF019.	Publicación de artículos.
 
-RF019.	Gestión de configuraciones de cuenta y notificaciones.
+RF020.	Creación de contenido multimedia.
 
-RF020.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
+RF021.	Publicación de contenido multimedia. 
 
-RF021.	Opciones para compartir perfiles y contenido en otras redes sociales.
+RF022.	Funcionalidades de interacción como "me gusta" 
 
-RF022.	Diseño de una interfaz intuitiva y amigable.
+RF023.  comentarios en publicaciones.
+
+RF024.	Motor de búsqueda para encontrar perfiles, empresas y ofertas de empleo.
+
+RF025.	Filtrado de resultados por ubicación, industria y nivel de experiencia.
+
+RF026.	Publicación de ofertas de empleo por parte de empresas.
+
+RF027.	Posibilidad para los usuarios de postularse a las ofertas.
+
+RF028.	Gestión de postulaciones por parte de los usuarios.
+
+RF029.	Sistema de mensajería para comunicación directa entre usuarios.
+
+RF030.	Notificaciones en tiempo real sobre solicitudes de conexión.
+
+RF031.	Notificaciones en tiempo real sobre mensajes.
+
+RF032.	Notificaciones en tiempo real sobre actualizaciones.
+
+RF033.	Configuración de la privacidad del perfil (quién puede ver la información).
+
+RF034.	Gestión de configuraciones de cuenta y notificaciones.
+
+RF035.	Integración con servicios de terceros para la importación de datos (portafolios, certificaciones).
+
+RF036.	Opciones para compartir perfiles y contenido en otras redes sociales.
+
+RF037.	Diseño de una interfaz intuitiva y amigable.
 
 
 
@@ -62,7 +92,7 @@ RF022.	Diseño de una interfaz intuitiva y amigable.
    RFN003. Implementación de medidas para prevenir ataques cibernéticos
 
 
-3. Rendimient
+3. Rendimiento
 
    RFN004. El sistema debe responder rápidamente a las interacciones del usuario
 
