@@ -154,7 +154,6 @@ RF040.  Opciones para compartir contenido en otras redes sociales.
 
 ## 💻-Diagrama de Clases 💻
 
-![Copia de DiagramaDeClases drawio 2](https://github.com/user-attachments/assets/8a7a5a77-0885-4af4-bb3e-32e992142964)
-
+![TerminarClases drawio](https://github.com/user-attachments/assets/d1aa6e65-a028-4b06-be4c-214f5dc03ff7)
 
 ![HackPcGIF](https://github.com/user-attachments/assets/754d5756-7dcf-46cd-8088-5ab8cfcf16db)
