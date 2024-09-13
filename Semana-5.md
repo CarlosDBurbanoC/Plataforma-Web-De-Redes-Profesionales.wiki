@@ -74,7 +74,7 @@ RF035.	Integración con servicios de terceros para la importación de datos (por
 
 RF036.	Opciones para compartir perfiles.
 
-RF037.	Diseño de una interfaz intuitiva y amigable.
+RF037.	Eliminar una publicación.
 
 RF038.  Autentificación de cuenta.
 
@@ -82,7 +82,6 @@ RF039.  Gestión de notificaciones que el usuario reciba.
 
 RF040.  Opciones para compartir contenido en otras redes sociales.
 
-RF041.  Eliminar una publicación.
 
 ### ✨ **-REQUERIMIENTOS NO FUNCIONALES** ✨
 
@@ -104,7 +103,7 @@ RF041.  Eliminar una publicación.
 
 4. Disponibilidad
 
-   RFN006. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo (El sistema debe estar disponible el 99% del tiempo, es decir que debe tener un alrededor de 1 minuto de inactividad por dia).
+   RFN006. Garantizar alta disponibilidad del sistema, con un tiempo de inactividad mínimo (El sistema debe estar disponible el 99% del tiempo, es decir que debe tener un alrededor de 1 minuto de inactividad por día).
 
 5. Mantenibilidad
 
