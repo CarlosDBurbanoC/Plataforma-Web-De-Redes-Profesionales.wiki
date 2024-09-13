@@ -4,7 +4,7 @@
 
 RF001.	Registro de usuarios mediante correo electrónico.
 
-RF002.	Autenticación a través de cuentas de redes sociales (opcional).
+RF002.	Autenticación a través de cuentas de redes sociales.
 
 RF003.	Recuperación segura de contraseñas.
 
