@@ -5,7 +5,7 @@
 # INTEGRANTES
 
 David luna
-Johana Catalina
-Luciana Cuenca 
-Carlos Burbano
-Valentina Burbano
+* Johana Catalina
+* Luciana Cuenca 
+* Carlos Burbano
+* Valentina Burbano
