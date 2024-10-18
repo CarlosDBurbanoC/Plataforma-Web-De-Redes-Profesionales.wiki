@@ -4,4 +4,13 @@
 
 # 1.2 Convenciones documentales
 
-[trabajo.xlsx](https://github.com/user-attachments/files/17434621/trabajo.xlsx)
+[Levantamiento de requerimientos - Finalizado.xlsx](https://github.com/user-attachments/files/17435319/Levantamiento.de.requerimientos.-.Finalizado.xlsx)
+
+![Diagramas de flujo](https://github.com/user-attachments/assets/8bba4930-7b2f-482e-a88a-d9b69ade846b)
+
+![Diagramas de flujo (1)](https://github.com/user-attachments/assets/2da7f373-4fff-4cfb-b28e-c97e7113d6cc)
+
+![Diagramas de flujo (2)](https://github.com/user-attachments/assets/829b83cd-5092-48e2-a884-8e32f3218171)
+
+
+
